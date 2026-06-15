@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse Immersive Theater | Content Dynamic Playback Grid</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="cv-global-loading-screen">
+        <div class="cv-loading-spinner-element"></div>
+    </div>
+
+    <nav class="cv-navigation-bar glass-panel scrolled-state">
+        <div class="global-container nav-flex-container">
+            <a href="index.html" class="brand-identity-logo">
+                <i class="fa-solid fa-clapperboard"></i> CINE<span>VERSE</span>
+            </a>
+            <ul class="nav-links-list">
+                <li><a href="index.html" class="nav-link-item">Home</a></li>
+                <li><a href="movies.html" class="nav-link-item">Movies</a></li>
+                <li><a href="genres.html" class="nav-link-item">Genres</a></li>
+                <li><a href="trending.html" class="nav-link-item">Trending</a></li>
+                <li><a href="watchlist.html" class="nav-link-item">Watchlist</a></li>
+                <li><a href="about.html" class="nav-link-item">About</a></li>
+                <li><a href="contact.html" class="nav-link-item">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="immersive-movie-backdrop-billboard" id="immersive-backdrop-anchor" style="padding-top:160px;">
+        <div class="global-container">
+            <div class="details-structural-grid-overlay">
+                <div class="details-poster-dock" id="details-poster-injection-dock">
+                    </div>
+                <div class="details-metadata-content-dock">
+                    <h1 id="details-title-string-injection">Masterwork Production</h1>
+                    <div class="metadata-pills-horizontal-row" id="details-metadata-pills-injection">
+                        </div>
+                    <p class="synopsis-textual-block" id="details-synopsis-text-injection">
+                        Loading detailed algorithmic documentation tracking target runtime stream asset profiles...
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="section-spacer" style="padding-top:40px;">
+        <div class="global-container">
+            <div class="media-player-theatre-stage" id="media-player-theatre-stage-anchor">
+                <div class="media-player-mock-stream-display">
+                    <div class="player-interaction-central-trigger" id="mock-player-play-trigger-core">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                    <h3 style="margin-top:20px; font-family:'Poppins'; z-index:10; font-weight:600;">STREAM DIGITAL RESOLUTION MASTER MIX</h3>
+                    <p style="color:var(--text-muted); z-index:10; font-size:0.9rem;">Click play to launch secure sandbox presentation track</p>
+                </div>
+            </div>
+
+            <div style="margin-top:40px;">
+                <h2 class="gradient-title">Principal Cast Hub</h2>
+                <div class="cast-profile-horizontal-row">
+                    <div class="cast-profile-node-card">
+                        <div class="cast-avatar-frame"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Cast Unit"></div>
+                        <h4>Alexander Vance</h4>
+                        <p>Lead Actor Profile</p>
+                    </div>
+                    <div class="cast-profile-node-card">
+                        <div class="cast-avatar-frame"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Cast Unit"></div>
+                        <h4>Elena Rostova</h4>
+                        <p>Supporting Actress</p>
+                    </div>
+                    <div class="cast-profile-node-card">
+                        <div class="cast-avatar-frame"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Cast Unit"></div>
+                        <h4>Marcus Vance</h4>
+                        <p>Antagonist Protocol</p>
+                    </div>
+                    <div class="cast-profile-node-card">
+                        <div class="cast-avatar-frame"><img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=200&q=80" alt="Cast Unit"></div>
+                        <h4>Siddharth Sharma</h4>
+                        <p>Narrator Deck</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top:60px;">
+                <h2 class="gradient-title">Similar Productions For You</h2>
+                <div class="movie-grid-system" id="details-similar-movies-grid-injection">
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="cv-master-application-footer">
+        <div class="global-container footer-copyright-disclaimer-bar">
+            <p>&copy; 2026 CineVerse Media Operations Grid. Architected cleanly using framework-free structural systems.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

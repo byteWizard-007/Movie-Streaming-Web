@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse | Premium Digital Movie Streaming Matrix Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="cv-global-loading-screen">
+        <div class="cv-loading-spinner-element"></div>
+        <h2 style="font-family:'Poppins'; font-weight:700; letter-spacing:3px;">CINEVERSE</h2>
+    </div>
+
+    <nav class="cv-navigation-bar glass-panel">
+        <div class="global-container nav-flex-container">
+            <a href="index.html" class="brand-identity-logo">
+                <i class="fa-solid fa-clapperboard"></i> CINE<span>VERSE</span>
+            </a>
+            <ul class="nav-links-list">
+                <li><a href="index.html" class="nav-link-item active-route-item">Home</a></li>
+                <li><a href="movies.html" class="nav-link-item">Movies</a></li>
+                <li><a href="genres.html" class="nav-link-item">Genres</a></li>
+                <li><a href="trending.html" class="nav-link-item">Trending</a></li>
+                <li><a href="watchlist.html" class="nav-link-item">Watchlist</a></li>
+                <li><a href="about.html" class="nav-link-item">About</a></li>
+                <li><a href="contact.html" class="nav-link-item">Contact</a></li>
+            </ul>
+            <div class="nav-action-cluster">
+                <a href="login.html" class="btn-core btn-secondary" style="padding: 8px 18px; font-size: 0.9rem;">Login</a>
+                <a href="register.html" class="btn-core btn-primary" style="padding: 8px 18px; font-size: 0.9rem;">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="cinematic-hero-display-engine">
+        <div class="global-container">
+            <div class="hero-textual-billboard scroll-reveal-item-element revealed-active-state">
+                <span style="color:var(--brand-primary); font-weight:700; text-transform:uppercase; letter-spacing:2px; display:block; margin-bottom:10px;">NOW STREAMING IN ULTRA HD</span>
+                <h1>Unlimited Movies, Endless Entertainment</h1>
+                <p>Experience structural premium cinematic masterworks built using raw design integrity. Stream your global narrative tracks unhindered, natively rendering at extreme modern fidelity specifications.</p>
+                <div class="hero-interactive-row">
+                    <button class="btn-core btn-primary" onclick="window.location.href='movies.html'"><i class="fa-solid fa-play"></i> Watch Now</button>
+                    <button class="btn-core btn-secondary" onclick="window.location.href='genres.html'"><i class="fa-solid fa-compass"></i> Explore Movies</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-spacer">
+        <div class="global-container">
+            <h2 class="gradient-title">Trending Now</h2>
+            <div class="movie-grid-system" id="index-trending-grid-injection">
+                </div>
+        </div>
+    </section>
+
+    <section class="section-spacer" style="background: var(--bg-surface);">
+        <div class="global-container">
+            <h2 class="gradient-title">Popular Genres</h2>
+            <div class="genre-matrix-grid-layout">
+                <div class="genre-billboard-card scroll-reveal-item-element" onclick="CineVerseViewControllers.redirectFilteredGenre('Action')">
+                    <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=400&q=80" alt="Action Cinematic Matrix">
+                    <div class="genre-card-overlay-plate"><h3>ACTION</h3></div>
+                </div>
+                <div class="genre-billboard-card scroll-reveal-item-element" onclick="CineVerseViewControllers.redirectFilteredGenre('Sci-Fi')">
+                    <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=400&q=80" alt="Sci-Fi Cinematic Matrix">
+                    <div class="genre-card-overlay-plate"><h3>SCI-FI</h3></div>
+                </div>
+                <div class="genre-billboard-card scroll-reveal-item-element" onclick="CineVerseViewControllers.redirectFilteredGenre('Thriller')">
+                    <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=400&q=80" alt="Thriller Cinematic Matrix">
+                    <div class="genre-card-overlay-plate"><h3>THRILLER</h3></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-spacer">
+        <div class="global-container">
+            <h2 class="gradient-title">New Releases</h2>
+            <div class="movie-grid-system" id="index-new-releases-injection">
+                </div>
+        </div>
+    </section>
+
+    <section class="section-spacer" style="background: var(--bg-surface);">
+        <div class="global-container">
+            <h2 class="gradient-title">Top Rated Movies</h2>
+            <div class="movie-grid-system" id="index-top-rated-injection">
+                </div>
+        </div>
+    </section>
+
+    <section class="section-spacer">
+        <div class="global-container">
+            <h2 class="gradient-title">Action Blockbusters</h2>
+            <div class="carousel-viewport-container">
+                <button class="carousel-nav-control carousel-nav-prev"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="carousel-track-wrapper" id="track-action-channel"></div>
+                <button class="carousel-nav-control carousel-nav-next"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-spacer" style="background: var(--bg-surface);">
+        <div class="global-container">
+            <h2 class="gradient-title">Fresh Comedies</h2>
+            <div class="carousel-viewport-container">
+                <button class="carousel-nav-control carousel-nav-prev"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="carousel-track-wrapper" id="track-comedy-channel"></div>
+                <button class="carousel-nav-control carousel-nav-next"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-spacer">
+        <div class="global-container">
+            <h2 class="gradient-title">Terrifying Horror</h2>
+            <div class="carousel-viewport-container">
+                <button class="carousel-nav-control carousel-nav-prev"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="carousel-track-wrapper" id="track-horror-channel"></div>
+                <button class="carousel-nav-control carousel-nav-next"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-spacer" style="background: var(--bg-surface);">
+        <div class="global-container">
+            <h2 class="gradient-title">Sci-Fi & Cyberpunk Realities</h2>
+            <div class="carousel-viewport-container">
+                <button class="carousel-nav-control carousel-nav-prev"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="carousel-track-wrapper" id="track-scifi-channel"></div>
+                <button class="carousel-nav-control carousel-nav-next"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-spacer">
+        <div class="global-container">
+            <h2 class="gradient-title">Family & Animation Favourites</h2>
+            <div class="carousel-viewport-container">
+                <button class="carousel-nav-control carousel-nav-prev"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="carousel-track-wrapper" id="track-family-channel"></div>
+                <button class="carousel-nav-control carousel-nav-next"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-spacer" style="background: linear-gradient(135deg, var(--bg-surface) 0%, var(--bg-base) 100%);">
+        <div class="global-container">
+            <div style="text-align:center;"><h2 class="gradient-title">What Our Critics Say</h2></div>
+            <div class="testimonial-carousel-slider-container glass-panel">
+                <div class="testimonial-track-element" id="testimonial-slider-track-node">
+                    <div class="testimonial-slide-card">
+                        <p>"CineVerse completely changes my entertainment paradigm. The zero-latency buffer interface and stunning glassmorphic UI layout provide unmatched aesthetic immersion."</p>
+                        <span class="testimonial-user-signature">Marcus Aurelius - Senior Platform Analyst</span>
+                    </div>
+                    <div class="testimonial-slide-card">
+                        <p>"The extreme diversity within their categorized channels provides immense discovery opportunities. A stellar platform architecture framework."</p>
+                        <span class="testimonial-user-signature">Seraphina Croft - Tech Director</span>
+                    </div>
+                    <div class="testimonial-slide-card">
+                        <p>"An absolute masterpiece of sleek minimalist engineering. Instant load states, robust sorting, and an interface that feels ready for 2026."</p>
+                        <span class="testimonial-user-signature">Nikolai Tesla - Full Stack Architect</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-spacer">
+        <div class="global-container">
+            <div class="platform-metrics-row-layout">
+                <div class="metric-data-block glass-panel scroll-reveal-item-element">
+                    <div class="metric-numerical-display" data-counter-max="100">0+</div>
+                    <div class="metric-contextual-label">Cinematic Titles</div>
+                </div>
+                <div class="metric-data-block glass-panel scroll-reveal-item-element">
+                    <div class="metric-numerical-display" data-counter-max="50">0+</div>
+                    <div class="metric-contextual-label">Genre Channels</div>
+                </div>
+                <div class="metric-data-block glass-panel scroll-reveal-item-element">
+                    <div class="metric-numerical-display" data-counter-max="10000">0+</div>
+                    <div class="metric-contextual-label">Active Terminals</div>
+                </div>
+                <div class="metric-data-block glass-panel scroll-reveal-item-element">
+                    <div class="metric-numerical-display" data-counter-max="500">0+</div>
+                    <div class="metric-contextual-label">Critic Reviews</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-spacer" style="background: var(--bg-surface);">
+        <div class="global-container">
+            <div style="text-align:center;"><h2 class="gradient-title">Frequently Asked Questions</h2></div>
+            <div class="faq-accordion-vertical-stack">
+                <div class="faq-node-item glass-panel scroll-reveal-item-element">
+                    <button class="faq-interactive-trigger-header">What streaming resolutions does CineVerse sustain? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-content-collapsible-panel"><p>CineVerse supports full 4K Ultra HD resolution streaming combined with Dolby Vision structural integration, provided your networking tier parameters sustain at least 25 Mbps downstream bandwidth capacity.</p></div>
+                </div>
+                <div class="faq-node-item glass-panel scroll-reveal-item-element">
+                    <button class="faq-interactive-trigger-header">How does the integrated Watchlist memory coordinate data? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-content-collapsible-panel"><p>Our architecture utilizes high-speed persistent localStorage client engines to preserve state structures instantly without requiring unnecessary database transaction calls.</p></div>
+                </div>
+                <div class="faq-node-item glass-panel scroll-reveal-item-element">
+                    <button class="faq-interactive-trigger-header">Is there cross-device sync available on other hardware architectures? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-content-collapsible-panel"><p>Yes, CineVerse's responsive interface design handles cross-platform viewport layouts flawlessly across modern desktop engines, mobile terminals, and immersive presentation screens.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="cv-master-application-footer">
+        <div class="global-container footer-structural-matrix-grid">
+            <div class="footer-corporate-identity-summary">
+                <a href="index.html" class="brand-identity-logo" style="margin-bottom:20px;">
+                    <i class="fa-solid fa-clapperboard"></i> CINE<span>VERSE</span>
+                </a>
+                <p>The definitive premium open-source OTT system web demonstration engine. Tailored with precise design standards to realize high-end interactive interfaces.</p>
+            </div>
+            <div class="footer-links-column-block">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home Deck</a></li>
+                    <li><a href="movies.html">Catalog Hub</a></li>
+                    <li><a href="genres.html">Genre Channels</a></li>
+                    <li><a href="trending.html">Trending Matrix</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-column-block">
+                <h4>Legals</h4>
+                <ul>
+                    <li><a href="#">Security Protocols</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Licensing Tiers</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-column-block">
+                <h4>Connect</h4>
+                <div style="display:flex; gap:20px; font-size:1.4rem; margin-top:10px;">
+                    <a href="#" style="color:var(--text-muted);"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" style="color:var(--text-muted);"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" style="color:var(--text-muted);"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright-disclaimer-bar">
+            <p>&copy; 2026 CineVerse Media Operations Grid. Architected cleanly using framework-free structural systems.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top-utility-trigger"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

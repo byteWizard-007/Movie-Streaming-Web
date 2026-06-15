@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse Catalog | Complete Advanced Cinematic Search Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="cv-global-loading-screen">
+        <div class="cv-loading-spinner-element"></div>
+    </div>
+
+    <nav class="cv-navigation-bar glass-panel scrolled-state">
+        <div class="global-container nav-flex-container">
+            <a href="index.html" class="brand-identity-logo">
+                <i class="fa-solid fa-clapperboard"></i> CINE<span>VERSE</span>
+            </a>
+            <ul class="nav-links-list">
+                <li><a href="index.html" class="nav-link-item">Home</a></li>
+                <li><a href="movies.html" class="nav-link-item active-route-item">Movies</a></li>
+                <li><a href="genres.html" class="nav-link-item">Genres</a></li>
+                <li><a href="trending.html" class="nav-link-item">Trending</a></li>
+                <li><a href="watchlist.html" class="nav-link-item">Watchlist</a></li>
+                <li><a href="about.html" class="nav-link-item">About</a></li>
+                <li><a href="contact.html" class="nav-link-item">Contact</a></li>
+            </ul>
+            <div class="nav-action-cluster">
+                <a href="login.html" class="btn-core btn-secondary" style="padding: 8px 18px; font-size: 0.9rem;">Login</a>
+                <a href="register.html" class="btn-core btn-primary" style="padding: 8px 18px; font-size: 0.9rem;">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="section-spacer" style="padding-top: 140px;">
+        <div class="global-container">
+            <h1 class="gradient-title">Complete Cinematic Catalog</h1>
+            
+            <div class="search-discovery-control-deck glass-panel">
+                <div class="search-field-wrapper-input">
+                    <input type="text" id="filter-search-input-field" placeholder="Search across titles, narratives or catalog items...">
+                </div>
+                <div class="multi-filter-select-row">
+                    <select id="filter-genre-selector">
+                        <option value="All">All Genre Channels</option>
+                        <option value="Action">Action</option>
+                        <option value="Adventure">Adventure</option>
+                        <option value="Comedy">Comedy</option>
+                        <option value="Drama">Drama</option>
+                        <option value="Thriller">Thriller</option>
+                        <option value="Horror">Horror</option>
+                        <option value="Sci-Fi">Sci-Fi</option>
+                        <option value="Fantasy">Fantasy</option>
+                        <option value="Family">Family</option>
+                        <option value="Animation">Animation</option>
+                    </select>
+                    <select id="filter-rating-selector">
+                        <option value="All">All Ratings</option>
+                        <option value="9.0">9.0+ Critic Tier</option>
+                        <option value="8.0">8.0+ High Tier</option>
+                        <option value="7.0">7.0+ Medium Tier</option>
+                    </select>
+                    <select id="filter-year-selector">
+                        <option value="All">All Release Years</option>
+                        <option value="2026">2026 Production Tier</option>
+                        <option value="2025">2025 Production Tier</option>
+                        <option value="2024">2024 Production Tier</option>
+                        <option value="2023">2023 Production Tier</option>
+                        <option value="2022">2022 Production Tier</option>
+                        <option value="2021">2021 Production Tier</option>
+                        <option value="2020">2020 Production Tier</option>
+                    </select>
+                    <select id="filter-sort-selector">
+                        <option value="rating-desc">Sort By Rating Matrix</option>
+                        <option value="year-desc">Sort By Release Timelines</option>
+                        <option value="title-asc">Sort Alphabetically (A-Z)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="movie-grid-system" id="catalog-discovery-matrix-output" style="margin-top:40px;">
+                </div>
+        </div>
+    </section>
+
+    <footer class="cv-master-application-footer">
+        <div class="global-container footer-copyright-disclaimer-bar">
+            <p>&copy; 2026 CineVerse Media Operations Grid. Architected cleanly using framework-free structural systems.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Inline routing patch handling external contextual overrides
+        document.addEventListener("DOMContentLoaded", () => {
+            const externalOverrideGenre = localStorage.getItem('cv_global_routing_genre_filter_override');
+            if(externalOverrideGenre) {
+                const drop = document.getElementById("filter-genre-selector");
+                if(drop) {
+                    drop.value = externalOverrideGenre;
+                    localStorage.removeItem('cv_global_routing_genre_filter_override');
+                    // Re-fire initialization validation protocol sequence
+                    if(CineVerseViewControllers.initDiscoveryCatalog) {
+                        CineVerseViewControllers.initDiscoveryCatalog();
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

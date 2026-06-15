@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse Terminal Setup | Secure Account Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="cv-global-loading-screen">
+        <div class="cv-loading-spinner-element"></div>
+    </div>
+
+    <main class="auth-system-center-viewport">
+        <div class="auth-structural-card-frame glass-panel">
+            <div class="auth-header-wrapper">
+                <a href="index.html" class="brand-identity-logo" style="justify-content:center; margin-bottom:20px;">
+                    <i class="fa-solid fa-clapperboard"></i> CINE<span>VERSE</span>
+                </a>
+                <h2>Establish Profile Terminal</h2>
+                <p>Complete structural specifications fields to deploy access parameters</p>
+            </div>
+
+            <form class="auth-functional-form" id="auth-functional-form-element" novalidate>
+                <div class="form-field-group-node">
+                    <label>Full Operational Name</label>
+                    <input type="text" placeholder="Johnathan Doe" required>
+                    <span class="client-side-validation-error-msg">Identity tracking values are mandatory.</span>
+                </div>
+                <div class="form-field-group-node">
+                    <label>Secured Email Address</label>
+                    <input type="email" placeholder="target@domain.com" required>
+                    <span class="client-side-validation-error-msg">Requires correct operational matching mail structure.</span>
+                </div>
+                <div class="form-field-group-node">
+                    <label>Secure Core Password</label>
+                    <input type="password" placeholder="••••••••••••" required>
+                    <button type="button" class="password-toggle-visibility-trigger">SHOW</button>
+                    <span class="client-side-validation-error-msg">Password must fit architectural configuration limits.</span>
+                </div>
+                <button type="submit" class="btn-core btn-primary" style="width:100%; margin-top:10px;">Register New Profile</button>
+            </form>
+
+            <div style="text-align:center; margin-top:30px; font-size:0.9rem; color:var(--text-muted);">
+                Configured profile active? <a href="login.html" style="color:var(--brand-primary); font-weight:600;">Login Here</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
